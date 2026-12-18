@@ -1,8 +1,8 @@
 # Triptych — Three Suits Duel
 
-> Competition: `best-card-game-20261218-0000`
-> Repository: `best-card-game-20261218`
-> Entry: `game/index.html` (static, offline, no build step, no external assets)
+[![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/rren7975-cell/best-card-game-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/rren7975-cell/best-card-game-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
 
 A polished browser card duel in three panels — **Ember**, **Tide**, **Thorn**.
 Fell eight keepers in a campaign ladder, draft a card between duels, and beat
